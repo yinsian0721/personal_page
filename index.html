@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff1f5">
+  <meta name="description" content="黃尹嫻的個人介紹頁：喜歡遊戲、畫畫、唱歌、羽球和日文。">
+  <title>黃尹嫻｜我的小小宇宙 ♡</title>
+  <style>
+    :root {
+      --pink: #e98cae;
+      --deep: #92566e;
+      --soft: #fff1f5;
+      --cream: #fffaf5;
+      --ink: #624b55;
+      --line: #f4dce5;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "Noto Sans TC", "微軟正黑體", sans-serif;
+      background:
+        radial-gradient(circle at 8% 12%, #ffe0eb 0 5px, transparent 6px),
+        radial-gradient(circle at 90% 30%, #f8d8e5 0 4px, transparent 5px),
+        linear-gradient(135deg, #fff8fa, #fffaf5 55%, #fff0f5);
+      line-height: 1.8;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1040px, calc(100% - 36px)); margin: auto; }
+    header { padding: 22px 0; }
+    nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .brand { color: var(--deep); font-weight: 900; letter-spacing: 1px; }
+    .nav-links { display: flex; gap: 20px; font-size: .92rem; }
+    .nav-links a:hover { color: var(--pink); }
+    .hero {
+      min-height: 520px; display: grid; place-items: center; text-align: center;
+      padding: 72px 20px 84px; position: relative;
+    }
+    .hero-card {
+      width: min(720px, 100%); padding: 54px 28px; border: 1px solid #fff;
+      border-radius: 34px; background: rgba(255,255,255,.72);
+      box-shadow: 0 18px 55px rgba(190, 120, 150, .12);
+      backdrop-filter: blur(8px);
+    }
+    .eyebrow { color: var(--pink); font-weight: 800; letter-spacing: 3px; font-size: .82rem; }
+    h1 { margin: 8px 0 10px; color: var(--deep); font-size: clamp(2.6rem, 8vw, 4.8rem); line-height: 1.2; }
+    .subtitle { margin: 0; font-size: 1.08rem; color: #987484; }
+    .sparkle { font-size: 2rem; margin: 12px 0; }
+    .pill {
+      display: inline-block; margin-top: 24px; padding: 10px 22px; border-radius: 999px;
+      color: white; background: linear-gradient(120deg, #ed9fba, #e783a8);
+      box-shadow: 0 8px 18px rgba(231,131,168,.25); font-weight: 700;
+    }
+    section { padding: 54px 0; }
+    .section-title { text-align: center; color: var(--deep); font-size: 1.9rem; margin: 0 0 8px; }
+    .section-note { text-align: center; color: #ad8a98; margin: 0 0 30px; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .item {
+      padding: 25px 22px; border: 1px solid var(--line); border-radius: 22px;
+      background: rgba(255,255,255,.82); text-align: center;
+      box-shadow: 0 10px 28px rgba(190,120,150,.07);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .item:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(190,120,150,.13); }
+    .item .emoji { font-size: 2.1rem; display: block; margin-bottom: 8px; }
+    .item h3 { margin: 0 0 4px; color: var(--deep); }
+    .item p { margin: 0; color: #987f89; font-size: .93rem; }
+    .talent { background: rgba(255,239,245,.65); border-block: 1px solid #f8e4eb; }
+    .talent .item { background: #fffdfd; }
+    .about {
+      max-width: 720px; margin: auto; text-align: center; padding: 30px;
+      background: rgba(255,255,255,.7); border: 1px dashed #e9b7c9; border-radius: 24px;
+    }
+    .about p { margin: 0; }
+    footer { text-align: center; padding: 30px 16px 42px; color: #b18b9a; font-size: .9rem; }
+    @media (max-width: 700px) {
+      .nav-links { gap: 12px; font-size: .82rem; }
+      .grid { grid-template-columns: 1fr 1fr; }
+      .hero { min-height: 440px; padding-inline: 0; }
+      .hero-card { padding: 42px 18px; }
+    }
+    @media (max-width: 440px) {
+      .grid { grid-template-columns: 1fr; }
+      .nav-links { gap: 9px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <nav aria-label="主要導覽">
+      <a class="brand" href="#top">♡ YIN-HSIAN</a>
+      <div class="nav-links">
+        <a href="#hobbies">我的興趣</a>
+        <a href="#talents">我的專長</a>
+        <a href="#about">關於我</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-card">
+        <div class="eyebrow">WELCOME TO MY LITTLE WORLD</div>
+        <div class="sparkle">🌷 ✨ 🧸</div>
+        <h1>黃尹嫻</h1>
+        <p class="subtitle">收集喜歡的事物，也把日子過得可可愛愛。</p>
+        <a class="pill" href="#about">來認識我吧 ♡</a>
+      </div>
+    </section>
+
+    <section id="hobbies">
+      <div class="wrap">
+        <h2 class="section-title">♡ 我的興趣</h2>
+        <p class="section-note">生活裡的小小快樂清單</p>
+        <div class="grid">
+          <article class="item"><span class="emoji">🎮</span><h3>打遊戲</h3><p>享受遊戲裡的冒險時光</p></article>
+          <article class="item"><span class="emoji">🎨</span><h3>畫畫</h3><p>把腦袋裡的可愛想法畫出來</p></article>
+          <article class="item"><span class="emoji">🎤</span><h3>唱歌</h3><p>用歌聲記錄好心情</p></article>
+          <article class="item"><span class="emoji">🏸</span><h3>打羽球</h3><p>動一動，享受揮拍的快樂</p></article>
+          <article class="item"><span class="emoji">🇯🇵</span><h3>學日文</h3><p>慢慢解鎖新的語言</p></article>
+          <article class="item"><span class="emoji">🌸</span><h3>日常收藏</h3><p>發現生活中可愛的小事</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="talents" class="talent">
+      <div class="wrap">
+        <h2 class="section-title">♡ 我的專長</h2>
+        <p class="section-note">這些也是我的個人特色！</p>
+        <div class="grid">
+          <article class="item"><span class="emoji">🐰</span><h3>畫可愛的東西</h3><p>讓紙上充滿萌萌的小角色</p></article>
+          <article class="item"><span class="emoji">🎶</span><h3>唱合聲高音</h3><p>找到漂亮的和聲與高音</p></article>
+          <article class="item"><span class="emoji">🛍️</span><h3>花錢</h3><p>看到喜歡的東西，購物魂就會燃燒</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <h2 class="section-title">♡ 關於我</h2>
+        <p class="section-note">簡單介紹一下這個人</p>
+        <div class="about">
+          <p>嗨！我是<strong>黃尹嫻</strong> 🌷<br>
+          喜歡遊戲、畫畫、唱歌、羽球，也正在學習日文。<br>
+          希望每天都能做一點喜歡的事，保持好奇心，<br>
+          把平凡的生活過成充滿粉紅泡泡的小日子！</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Made with ♡ by 黃尹嫻 · Have a lovely day!</footer>
+</body>
+</html>
