@@ -3,134 +3,115 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f9e2e9">
-<meta name="description" content="黃尹嫻的個人介紹頁｜喜歡遊戲、畫畫、唱歌、羽球和日文。">
-<title>黃尹嫻 — A Little World of Mine</title>
+<meta name="theme-color" content="#fff4f6">
+<meta name="description" content="黃尹嫻的個人介紹頁。">
+<title>黃尹嫻｜Hello, I'm Yin-Hsian</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap');
-:root{--ink:#684956;--rose:#a85f79;--pink:#e9b8c7;--pale:#fff7f8;--cream:#fffaf5;--line:#edcfda;--berry:#c77f98}
+:root{--pink:#edcbd5;--pink-dark:#c9879e;--rose:#966477;--ink:#6e5861;--muted:#a38b94;--bg:#fffafa;--line:#f0dfe4}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;color:var(--ink);font-family:'Noto Sans TC',sans-serif;line-height:1.8;background:#fff9f8;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.8}
 a{color:inherit;text-decoration:none}
-.wrap{width:min(1080px,calc(100% - 44px));margin:auto}
-.topbar{position:relative;z-index:2;padding:22px 0}
+.wrap{width:min(1020px,calc(100% - 40px));margin:auto}
+header{padding:22px 0}
 nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{font:italic 1.45rem 'DM Serif Display',serif;color:var(--rose);letter-spacing:1px}
-.logo span{color:#d9a7b8}
-.links{display:flex;gap:28px;font-size:.88rem;color:#997b87}
-.links a{position:relative}
-.links a:after{content:"";position:absolute;left:0;bottom:-5px;width:0;height:1px;background:var(--berry);transition:.25s}
-.links a:hover:after{width:100%}
-.hero{position:relative;min-height:650px;display:grid;place-items:center;padding:45px 0 85px;isolation:isolate}
-.hero:before{content:"";position:absolute;z-index:-2;width: min(78vw,760px);height:min(78vw,760px);border-radius:50%;background:radial-gradient(circle,#f9e2e9 0,#fbeaf0 47%,rgba(255,247,248,0) 70%);top:50%;left:50%;transform:translate(-50%,-53%)}
-.hero:after{content:"";position:absolute;z-index:-1;inset:8% 3% 10%;border:1px solid rgba(224,174,190,.35);border-radius:48% 52% 44% 56% / 50% 45% 55% 50%;transform:rotate(-8deg);pointer-events:none}
-.hero-inner{position:relative;width:min(760px,100%);text-align:center;padding:74px 28px 66px;background:rgba(255,253,252,.76);border:1px solid rgba(255,255,255,.95);box-shadow:0 25px 90px rgba(163,103,126,.12);backdrop-filter:blur(8px)}
-.kicker{font: .78rem 'DM Serif Display',serif;letter-spacing:5px;color:#c18499}
-.hero-flower{font-family:Georgia,serif;color:#d9a6b8;font-size:2.2rem;letter-spacing:13px;line-height:1.2;margin:10px 0 20px}
-h1{font-size:clamp(3.2rem,9vw,6rem);line-height:1.15;letter-spacing:.2em;font-weight:600;color:var(--rose);margin:0 0 16px;text-shadow:3px 4px 0 rgba(238,205,216,.55)}
-.hero-sub{font-size:1rem;letter-spacing:.12em;color:#987c87;margin:0}
-.hero-en{font:italic 1.05rem 'DM Serif Display',serif;color:#c18b9e;margin:12px 0 0}
-.hero-cta{display:inline-flex;align-items:center;gap:12px;margin-top:30px;padding:11px 25px;border-radius:30px;color:white;background:linear-gradient(110deg,#d99caf,#bd7892);box-shadow:0 9px 22px rgba(190,120,146,.25);font-size:.9rem;transition:.2s}
-.hero-cta:hover{transform:translateY(-3px);box-shadow:0 13px 26px rgba(190,120,146,.32)}
-.float-note{position:absolute;font:italic 1rem 'DM Serif Display',serif;color:#c48da1;letter-spacing:1px}
-.note-left{left:4%;top:24%;transform:rotate(-12deg)}.note-right{right:4%;bottom:23%;transform:rotate(10deg)}
-.deco{position:absolute;color:#e5bdca;font-family:Georgia,serif;pointer-events:none}
-.deco.one{left:9%;bottom:18%;font-size:2.5rem;transform:rotate(-20deg)}.deco.two{right:10%;top:17%;font-size:2rem;transform:rotate(18deg)}
-section{padding:76px 0;position:relative}
-.heading{text-align:center;margin-bottom:38px}
-.heading .en{font:italic 1rem 'DM Serif Display',serif;color:#c28da0;letter-spacing:2px}
-.heading h2{font-size:2rem;font-weight:600;letter-spacing:.16em;color:var(--rose);margin:3px 0 2px}
-.heading p{font-size:.87rem;color:#aa8e99;margin:0}
-.heading-mark{color:#d6a4b5;letter-spacing:9px;font-family:Georgia,serif}
-.hobby-section{background:linear-gradient(180deg,#fffaf9,#fff5f7 50%,#fffaf9)}
-.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
-.card{position:relative;min-height:218px;padding:25px 14px 22px;text-align:center;overflow:hidden;background:rgba(255,255,255,.86);border:1px solid #f0dce3;box-shadow:0 12px 32px rgba(174,119,139,.07);transition:transform .25s,box-shadow .25s}
-.card:before{content:"";position:absolute;width:90px;height:90px;border:1px solid #f2dce4;border-radius:50%;top:-48px;right:-38px}
-.card:hover{transform:translateY(-7px);box-shadow:0 18px 38px rgba(174,119,139,.14)}
-.card .num{font:italic .85rem 'DM Serif Display',serif;color:#d5a3b4;letter-spacing:2px}
-.card .icon{height:67px;display:grid;place-items:center;margin:7px 0;color:#c9829d}
-.card .icon svg{width:43px;height:43px;stroke:currentColor;stroke-width:1.35;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.card h3{font-size:1.04rem;color:#895d70;margin:4px 0}
-.card p{font-size:.78rem;color:#a68c96;margin:0;line-height:1.7}
-.talent-section{background:linear-gradient(125deg,#f7e4ea,#fff1f4 50%,#f9e9ed);overflow:hidden}
-.talent-section:before{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(201,143,163,.22);border-radius:50%;left:-250px;top:5%}
-.talent-section:after{content:"";position:absolute;width:320px;height:320px;border:1px solid rgba(201,143,163,.22);border-radius:50%;right:-180px;bottom:-130px}
-.talent-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;position:relative;z-index:1}
-.talent-card{padding:32px 22px 29px;text-align:center;background:rgba(255,255,255,.74);border:1px solid rgba(255,255,255,.9);box-shadow:0 14px 35px rgba(171,111,134,.09)}
-.talent-card .big{font:italic 2.7rem 'DM Serif Display',serif;color:#d49caf;line-height:1.2}
-.talent-card h3{color:#895d70;font-size:1.08rem;margin:12px 0 4px}
-.talent-card p{font-size:.86rem;color:#a68c96;margin:0}
-.about-section{background:#fffaf8}
-.about-box{max-width:790px;margin:auto;display:grid;grid-template-columns:150px 1fr;align-items:center;gap:30px;padding:38px;background:white;border:1px solid #f0dce3;box-shadow:12px 12px 0 #f9e9ee,0 18px 45px rgba(174,119,139,.08)}
-.about-seal{width:130px;height:130px;border-radius:50%;display:grid;place-items:center;text-align:center;background:linear-gradient(145deg,#f8e3e9,#fff5f6);border:1px solid #edcfda;color:#b77b91;font:italic 1.3rem 'DM Serif Display',serif;line-height:1.35}
-.about-copy h3{font-size:1.35rem;color:var(--rose);margin:0 0 8px}
-.about-copy p{font-size:.93rem;color:#8e737e;margin:0}
-.about-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}
-.about-tags span{font-size:.76rem;color:#a56f83;background:#fff3f6;border:1px solid #f0dce3;border-radius:20px;padding:4px 12px}
-footer{padding:38px 15px 45px;text-align:center;background:#f9e9ee;color:#a77c8d}
-footer .footer-title{font:italic 1.35rem 'DM Serif Display',serif;letter-spacing:2px}
-footer small{display:block;margin-top:5px;font-size:.72rem;letter-spacing:1px;color:#b895a2}
-@media(max-width:850px){.cards{grid-template-columns:repeat(3,1fr)}.hero{min-height:570px}.float-note{display:none}}
-@media(max-width:600px){.wrap{width:calc(100% - 30px)}nav{align-items:flex-start;flex-direction:column}.links{width:100%;justify-content:space-between;gap:8px;font-size:.82rem}.hero{min-height:520px;padding:35px 0 55px}.hero-inner{padding:58px 15px}.hero:after{inset:8% 0}.deco.one{left:2%;bottom:9%}.deco.two{right:3%;top:8%}section{padding:58px 0}.cards{grid-template-columns:repeat(2,1fr);gap:11px}.card{min-height:195px;padding:20px 10px}.talent-grid{grid-template-columns:1fr;gap:13px}.talent-card{padding:23px}.about-box{grid-template-columns:1fr;text-align:center;padding:27px 20px;gap:17px}.about-seal{margin:auto;width:108px;height:108px}.about-tags{justify-content:center}.heading h2{font-size:1.7rem}}
+.logo{font-family:Georgia,serif;font-size:1.15rem;letter-spacing:1.5px;color:var(--rose)}
+.links{display:flex;gap:25px;font-size:.88rem;color:var(--muted)}
+.links a:hover{color:var(--pink-dark)}
+.hero{padding:68px 0 92px}
+.hero-panel{position:relative;overflow:hidden;min-height:390px;display:grid;place-items:center;text-align:center;padding:55px 24px;background:linear-gradient(120deg,#f8e5eb,#fff1f4 55%,#f9e9ed);border-radius:5px}
+.hero-panel:before{content:"";position:absolute;width:290px;height:290px;border:1px solid rgba(201,135,158,.25);border-radius:50%;left:-155px;top:-155px}
+.hero-panel:after{content:"";position:absolute;width:230px;height:230px;border:1px solid rgba(201,135,158,.2);border-radius:50%;right:-120px;bottom:-130px}
+.eyebrow{font:italic .9rem Georgia,serif;letter-spacing:2px;color:#b77d91}
+.hero h1{font-size:clamp(3rem,8vw,5rem);letter-spacing:.18em;font-weight:600;color:var(--rose);margin:12px 0}
+.hero p{margin:0;color:#8f7480;font-size:1rem;letter-spacing:.06em}
+.hero .sub-en{font:italic 1rem Georgia,serif;color:#b48797;margin-top:10px}
+.hero-link{display:inline-block;margin-top:25px;padding:9px 23px;border:1px solid #d9aaba;border-radius:24px;color:var(--rose);font-size:.88rem;transition:.2s}
+.hero-link:hover{background:#fff8fa;transform:translateY(-2px)}
+section{padding:64px 0}
+.section-head{text-align:center;margin-bottom:30px}
+.section-head .en{font:italic .95rem Georgia,serif;color:#bd8a9b;letter-spacing:1.5px}
+.section-head h2{margin:2px 0;color:var(--rose);font-size:1.8rem;letter-spacing:.12em}
+.section-head p{margin:0;color:var(--muted);font-size:.87rem}
+.hobbies{background:#fff5f7}
+.hobby-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.hobby{padding:25px 12px 22px;text-align:center;background:#fffdfd;border:1px solid var(--line);border-radius:7px;transition:transform .2s,box-shadow .2s}
+.hobby:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(150,100,120,.09)}
+.hobby-icon{height:52px;display:grid;place-items:center;color:var(--pink-dark);font:2rem Georgia,serif}
+.hobby h3{font-size:1rem;color:var(--rose);margin:8px 0 3px}
+.hobby p{font-size:.78rem;color:var(--muted);margin:0}
+.talents{background:#fffafa}
+.talent-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.talent{padding:25px 18px;text-align:center;border:1px solid var(--line);border-radius:7px;background:#fff}
+.talent .mark{font:1.8rem Georgia,serif;color:#d39bad}
+.talent h3{margin:7px 0 3px;color:var(--rose);font-size:1rem}
+.talent p{margin:0;color:var(--muted);font-size:.84rem}
+.about{background:#fff5f7}
+.about-box{max-width:760px;margin:auto;padding:30px 34px;background:#fff;border:1px solid var(--line);border-radius:7px;text-align:center}
+.about-box h3{margin:0 0 10px;color:var(--rose);font-size:1.25rem}
+.about-box p{margin:0;color:#806c74;font-size:.92rem}
+.tags{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin-top:18px}
+.tags span{padding:4px 13px;border-radius:20px;background:#fff4f6;border:1px solid #f0dfe4;color:#a47789;font-size:.78rem}
+footer{text-align:center;padding:28px 15px 35px;color:#ad8d99;font:italic .9rem Georgia,serif}
+@media(max-width:760px){.hobby-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:540px){.wrap{width:calc(100% - 28px)}nav{align-items:flex-start;flex-direction:column}.links{width:100%;justify-content:space-between;gap:8px;font-size:.78rem}.hero{padding:42px 0 58px}.hero-panel{min-height:340px;padding:40px 15px}.hobby-grid{grid-template-columns:repeat(2,1fr);gap:10px}.talent-grid{grid-template-columns:1fr}.about-box{padding:25px 18px}section{padding:52px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 </style>
 </head>
 <body>
-<header class="topbar wrap">
+<header class="wrap">
 <nav aria-label="主要導覽">
-<a class="logo" href="#top">YIN-HSIAN <span>✳</span></a>
-<div class="links"><a href="#hobbies">MY HOBBIES</a><a href="#talents">MY TALENTS</a><a href="#about">ABOUT ME</a></div>
+<a class="logo" href="#top">YIN-HSIAN</a>
+<div class="links"><a href="#hobbies">興趣</a><a href="#talents">專長</a><a href="#about">關於我</a></div>
 </nav>
 </header>
 <main id="top">
 <section class="hero">
-<span class="float-note note-left">stay lovely</span><span class="float-note note-right">little joys ♡</span>
-<span class="deco one" aria-hidden="true">✳</span><span class="deco two" aria-hidden="true">✧</span>
-<div class="hero-inner">
-<div class="kicker">WELCOME TO MY PERSONAL PAGE</div>
-<div class="hero-flower" aria-hidden="true">✿　·　✧　·　✿</div>
+<div class="wrap">
+<div class="hero-panel">
+<div>
+<div class="eyebrow">HELLO, NICE TO MEET YOU</div>
 <h1>黃尹嫻</h1>
-<p class="hero-sub">收藏喜歡的事物，創造自己的小小宇宙。</p>
-<p class="hero-en">A little world filled with things I love.</p>
-<a class="hero-cta" href="#about">探索我的世界 <span>↗</span></a>
+<p>喜歡畫畫、音樂，也喜歡生活裡的小小驚喜。</p>
+<div class="sub-en">Welcome to my little page.</div>
+<a class="hero-link" href="#about">More about me　↗</a>
 </div>
-</section>
-
-<section class="hobby-section" id="hobbies">
-<div class="wrap">
-<div class="heading"><div class="en">Things I Enjoy</div><h2>我的興趣</h2><p>讓生活閃閃發亮的小愛好</p><div class="heading-mark">— ✧ —</div></div>
-<div class="cards">
-<article class="card"><div class="num">01 / PLAY</div><div class="icon"><svg viewBox="0 0 48 48"><path d="M16 17h16c5 0 8 4 9 10l2 8c1 4-3 6-6 3l-6-6H17l-6 6c-3 3-7 1-6-3l2-8c1-6 4-10 9-10Z"/><path d="M15 23v9m-4.5-4.5h9M31 25h.1M36 30h.1"/></svg></div><h3>打遊戲</h3><p>在不同世界裡探索樂趣</p></article>
-<article class="card"><div class="num">02 / CREATE</div><div class="icon"><svg viewBox="0 0 48 48"><path d="m8 34 3-10L31 4l9 9-20 20-10 3Z"/><path d="m27 8 9 9M8 34l9 2-6-6M7 41h34"/></svg></div><h3>畫畫</h3><p>把腦海裡的想像變成畫面</p></article>
-<article class="card"><div class="num">03 / MUSIC</div><div class="icon"><svg viewBox="0 0 48 48"><path d="M19 35V11l22-4v24"/><ellipse cx="12" cy="36" rx="7" ry="5"/><ellipse cx="34" cy="32" rx="7" ry="5"/><path d="M19 17l22-4"/></svg></div><h3>唱歌</h3><p>用旋律替日常加點色彩</p></article>
-<article class="card"><div class="num">04 / SPORTS</div><div class="icon"><svg viewBox="0 0 48 48"><path d="M9 36 26 19M7 39l5 5 4-4-5-5-4 4ZM26 19l5-5M29 11l8-8M31 15l8-8M35 19l8-8"/><path d="M28 12c-4-5-10-5-14-1s-4 10 1 14"/></svg></div><h3>打羽球</h3><p>享受揮拍時的活力與節奏</p></article>
-<article class="card"><div class="num">05 / LANGUAGE</div><div class="icon"><svg viewBox="0 0 48 48"><path d="M7 10h34v25H21l-9 7v-7H7z"/><path d="M15 19h18M15 25h13"/><path d="M33 30l4 4 7-9"/></svg></div><h3>學日文</h3><p>慢慢打開新的語言世界</p></article>
 </div>
 </div>
 </section>
-
-<section class="talent-section" id="talents">
+<section class="hobbies" id="hobbies">
 <div class="wrap">
-<div class="heading"><div class="en">A Few Special Skills</div><h2>我的專長</h2><p>認真又有點幽默的個人技能</p><div class="heading-mark">— ♡ —</div></div>
+<div class="section-head"><div class="en">Things I Like</div><h2>我的興趣</h2><p>日常生活中的喜歡清單</p></div>
+<div class="hobby-grid">
+<article class="hobby"><div class="hobby-icon">♧</div><h3>打遊戲</h3><p>享受探索與挑戰</p></article>
+<article class="hobby"><div class="hobby-icon">✎</div><h3>畫畫</h3><p>把想像畫出來</p></article>
+<article class="hobby"><div class="hobby-icon">♫</div><h3>唱歌</h3><p>讓音樂陪伴日常</p></article>
+<article class="hobby"><div class="hobby-icon">⌁</div><h3>打羽球</h3><p>享受運動的節奏</p></article>
+<article class="hobby"><div class="hobby-icon">あ</div><h3>學日文</h3><p>慢慢認識新語言</p></article>
+</div>
+</div>
+</section>
+<section class="talents" id="talents">
+<div class="wrap">
+<div class="section-head"><div class="en">My Little Talents</div><h2>我的專長</h2><p>一些屬於我的小技能</p></div>
 <div class="talent-grid">
-<article class="talent-card"><div class="big">✎</div><h3>畫可愛的東西</h3><p>把可愛的小靈感變成作品</p></article>
-<article class="talent-card"><div class="big">♫</div><h3>唱合聲高音</h3><p>享受聲音交織在一起的瞬間</p></article>
-<article class="talent-card"><div class="big">♡</div><h3>花錢</h3><p>對喜歡的東西總是很有熱情</p></article>
+<article class="talent"><div class="mark">✎</div><h3>畫可愛的東西</h3><p>把可愛的靈感變成作品</p></article>
+<article class="talent"><div class="mark">♫</div><h3>唱合聲高音</h3><p>享受和聲交織的感覺</p></article>
+<article class="talent"><div class="mark">♡</div><h3>花錢</h3><p>看到喜歡的東西就很心動</p></article>
 </div>
 </div>
 </section>
-
-<section class="about-section" id="about">
+<section class="about" id="about">
 <div class="wrap">
-<div class="heading"><div class="en">Nice To Meet You</div><h2>關於我</h2><p>很高興你來到我的小天地</p><div class="heading-mark">— ✧ —</div></div>
+<div class="section-head"><div class="en">A Little About Me</div><h2>關於我</h2></div>
 <div class="about-box">
-<div class="about-seal">HELLO<br>there<br>♡</div>
-<div class="about-copy"><h3>嗨！我是黃尹嫻。</h3><p>平常喜歡打遊戲、畫畫、唱歌和打羽球，也正在努力學習日文。喜歡用畫筆創作可愛的事物，也享受音樂帶來的快樂。希望未來能繼續探索新事物，把每一天都過得充實又有趣！</p><div class="about-tags"><span>遊戲玩家</span><span>畫畫愛好者</span><span>音樂控</span><span>日文學習中</span></div></div>
+<h3>嗨！我是黃尹嫻。</h3>
+<p>平常喜歡打遊戲、畫畫、唱歌和打羽球，也正在學習日文。<br>希望能持續做喜歡的事，探索新的興趣，讓每一天都過得充實又有趣。</p>
+<div class="tags"><span>遊戲</span><span>繪畫</span><span>音樂</span><span>羽球</span><span>日文學習中</span></div>
 </div>
 </div>
 </section>
 </main>
-<footer><div class="footer-title">Thank you for stopping by ♡</div><small>MADE WITH LOVE · 黃尹嫻</small></footer>
+<footer>Made with ♡ by 黃尹嫻</footer>
 </body>
 </html>
