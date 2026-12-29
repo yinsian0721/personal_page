@@ -29,7 +29,8 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
 .hero h1{font-family:"LXGW WenKai TC","KaiTi","DFKai-SB",serif;font-size:clamp(3.2rem,8vw,5.2rem);letter-spacing:.18em;font-weight:700;color:var(--rose);margin:12px 0}
 .hero p{margin:0;color:#8f7480;font-size:1rem;letter-spacing:.06em}
 .hero .sub-en{font:italic 1rem Georgia,serif;color:#b48797;margin-top:10px}
-.motto{margin-top:18px!important;color:#966477!important;font-size:1.02rem!important;letter-spacing:.04em!important}
+.motto{margin-top:18px!important;color:#966477!important;font-size:1.02rem!important;letter-spacing:.04em!important;animation:rotate-diagonal-1 .4s linear both;transform-style:preserve-3d}
+@keyframes rotate-diagonal-1{0%{transform:rotate3d(1,1,0,0deg)}50%{transform:rotate3d(1,1,0,-180deg)}100%{transform:rotate3d(1,1,0,-360deg)}}
 .hero-link{display:inline-block;margin-top:25px;padding:9px 23px;border:1px solid #d9aaba;border-radius:24px;color:var(--rose);font-size:.88rem;transition:.2s}
 .hero-link:hover{background:#fff8fa;transform:translateY(-2px)}
 section{padding:64px 0}
@@ -66,7 +67,7 @@ section{padding:64px 0}
 footer{text-align:center;padding:28px 15px 35px;color:#ad8d99;font:italic .9rem Georgia,serif}
 @media(max-width:760px){.hobby-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:540px){.wrap{width:calc(100% - 28px)}nav{align-items:flex-start;flex-direction:column}.links{width:100%;justify-content:space-between;gap:8px;font-size:.78rem}.hero{padding:42px 0 58px}.hero-panel{min-height:340px;padding:40px 15px}.hobby-grid{grid-template-columns:repeat(2,1fr);gap:10px}.talent-grid{grid-template-columns:1fr}.about-box{padding:25px 18px}section{padding:52px 0}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
